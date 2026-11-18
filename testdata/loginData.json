@@ -1,0 +1,27 @@
+[
+  {
+    "testName": "Valid Login",
+    "username": "Admin",
+    "password": "admin123",
+    "expectedResult": "success"
+  },
+  {
+    "testName": "Invalid Password",
+    "username": "Admin",
+    "password": "wrongpassword",
+    "expectedResult": "failure"
+  },
+  {
+    "testName": "Invalid Username",
+    "username": "WrongUser",
+    "password": "admin123",
+    "expectedResult": "failure"
+  }
+  ,
+  {
+  "testName": "Invalid User And Password",
+  "username": "WrongUser",
+  "password": "wrongpassword",
+  "expectedResult": "failure"
+  }
+]
