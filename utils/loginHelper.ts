@@ -1,10 +1,7 @@
 import { expect, Page } from '@playwright/test';
 
-export async function login(
-    page: Page,
-    username: string,
-    password: string
-) {
+export async function login(page: Page, username: string, password: string) 
+{
 
     await expect(page).toHaveTitle(/OrangeHRM/);
 

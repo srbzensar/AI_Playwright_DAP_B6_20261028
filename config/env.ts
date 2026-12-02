@@ -1,6 +1,6 @@
-// import dotenv from 'dotenv';
+import dotenv from 'dotenv';
 
-// dotenv.config();
+dotenv.config();
 
 // if(!process.env.APP_URL || !process.env.userId || !process.env.passwd) {
 //     throw new Error('Environment variables APP_URL, userId, and passwd must be set');
@@ -25,5 +25,7 @@ function getEnvVariable(name: string): string {
 export const config = {
     url: getEnvVariable('APP_URL'),
     username: getEnvVariable('userId'),
-    password: getEnvVariable('passwd')
+    password: getEnvVariable('passwd'),
+    owm_url: getEnvVariable('OWM_URL'),
+    owm_key: getEnvVariable('OWM_KEY')
 };

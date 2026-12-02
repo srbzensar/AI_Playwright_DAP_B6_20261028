@@ -1,0 +1,14 @@
+[
+  {
+    "city": "Pune",
+    "expectedStatus": 200
+  },
+  {
+    "city": "Mumbai",
+    "expectedStatus": 200
+  },
+  {
+    "city": "InvalidCity123",
+    "expectedStatus": 404
+  }
+]
