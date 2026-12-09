@@ -1,0 +1,289 @@
+- generic [ref=e2]:
+  - generic [ref=e3]:
+    - link "Skip to content" [ref=e4] [cursor=pointer]:
+      - /url: "#start-of-content"
+    - banner [ref=e9]:
+      - heading "Navigation Menu" [level=2] [ref=e10]
+      - generic [ref=e11]:
+        - link "Homepage" [ref=e14] [cursor=pointer]:
+          - /url: /
+        - generic [ref=e17]:
+          - navigation "Global" [ref=e18]:
+            - list [ref=e19]:
+              - listitem [ref=e20]:
+                - button "Products" [ref=e22] [cursor=pointer]
+              - listitem [ref=e25]:
+                - button "Developers" [ref=e27] [cursor=pointer]
+              - listitem [ref=e30]:
+                - button "Businesses" [ref=e32] [cursor=pointer]
+              - listitem [ref=e35]:
+                - button "Resources" [ref=e37] [cursor=pointer]
+              - listitem [ref=e40]:
+                - link "Pricing" [ref=e41] [cursor=pointer]:
+                  - /url: https://github.com/pricing
+          - generic [ref=e42]:
+            - button "Search or jump to, type / to search" [ref=e44] [cursor=pointer]
+            - generic [ref=e50]:
+              - link "Sign in" [ref=e52] [cursor=pointer]:
+                - /url: /login?return_to=https%3A%2F%2Fgithub.com%2Fsrbzensar%2FAI_Playwright_DAP_B6_20261028
+              - link "Sign up" [ref=e55] [cursor=pointer]:
+                - /url: /signup?ref_cta=Sign+up&ref_loc=header+logged+out&ref_page=%2F%3Cuser-name%3E%2F%3Crepo-name%3E&source=header-repo&source_repo=srbzensar%2FAI_Playwright_DAP_B6_20261028
+              - button "Appearance settings" [ref=e58] [cursor=pointer]
+  - main [ref=e65]:
+    - generic "Global navigation menu" [ref=e68]:
+      - navigation "Breadcrumbs" [ref=e71]:
+        - list [ref=e72]:
+          - listitem [ref=e73]:
+            - link "srbzensar" [ref=e74] [cursor=pointer]:
+              - /url: /srbzensar
+          - listitem [ref=e76]:
+            - link "AI_Playwright_DAP_B6_20261028" [ref=e77] [cursor=pointer]:
+              - /url: /srbzensar/AI_Playwright_DAP_B6_20261028
+      - heading "Repository navigation" [level=2] [ref=e80]
+      - navigation "Repository" [ref=e81]:
+        - list [ref=e82]:
+          - listitem [ref=e83]:
+            - link "Code" [ref=e84] [cursor=pointer]:
+              - /url: /srbzensar/AI_Playwright_DAP_B6_20261028
+          - listitem [ref=e89]:
+            - link "Issues" [ref=e90] [cursor=pointer]:
+              - /url: /srbzensar/AI_Playwright_DAP_B6_20261028/issues
+          - listitem [ref=e96]:
+            - link "Pull requests" [ref=e97] [cursor=pointer]:
+              - /url: /srbzensar/AI_Playwright_DAP_B6_20261028/pulls
+          - listitem [ref=e102]:
+            - link "Actions" [ref=e103] [cursor=pointer]:
+              - /url: /srbzensar/AI_Playwright_DAP_B6_20261028/actions
+          - listitem [ref=e108]:
+            - link "Projects" [ref=e109] [cursor=pointer]:
+              - /url: /srbzensar/AI_Playwright_DAP_B6_20261028/projects
+          - listitem [ref=e114]:
+            - link "Security and quality" [ref=e115] [cursor=pointer]:
+              - /url: /srbzensar/AI_Playwright_DAP_B6_20261028/security
+          - listitem [ref=e120]:
+            - link "Insights" [ref=e121] [cursor=pointer]:
+              - /url: /srbzensar/AI_Playwright_DAP_B6_20261028/pulse
+    - generic [ref=e138]:
+      - generic [ref=e142]:
+        - generic [ref=e145]:
+          - img "srbzensar" [ref=e146]
+          - generic "AI_Playwright_DAP_B6_20261028" [ref=e147]:
+            - strong [ref=e148]:
+              - link "AI_Playwright_DAP_B6_20261028" [ref=e149] [cursor=pointer]:
+                - /url: /srbzensar/AI_Playwright_DAP_B6_20261028
+          - generic [ref=e150]: Public
+        - list [ref=e152]:
+          - listitem [ref=e153]:
+            - link "You must be signed in to change notification settings" [ref=e154] [cursor=pointer]:
+              - /url: /login?return_to=%2Fsrbzensar%2FAI_Playwright_DAP_B6_20261028
+              - generic [ref=e155]: Notifications
+          - listitem [ref=e157]:
+            - link "You must be signed in to fork a repository" [ref=e158] [cursor=pointer]:
+              - /url: /login?return_to=%2Fsrbzensar%2FAI_Playwright_DAP_B6_20261028
+              - generic [ref=e160]:
+                - text: Fork
+                - generic [aria-hidden] [ref=e161]: "0"
+                - generic [ref=e162]: (0)
+          - listitem [ref=e163]:
+            - link "Star (0)" [ref=e164] [cursor=pointer]:
+              - /url: /login?return_to=%2Fsrbzensar%2FAI_Playwright_DAP_B6_20261028
+              - generic [ref=e166]:
+                - text: Star
+                - generic [aria-hidden] [ref=e167]: "0"
+                - generic [ref=e168]: (0)
+      - generic [ref=e169]:
+        - generic [ref=e172]:
+          - generic [ref=e173]:
+            - generic [ref=e174]:
+              - button "main branch" [ref=e176] [cursor=pointer]:
+                - generic [ref=e177]: main
+              - generic [ref=e181]:
+                - link "Branches" [ref=e182] [cursor=pointer]:
+                  - /url: /srbzensar/AI_Playwright_DAP_B6_20261028/branches
+                - link "Tags" [ref=e185] [cursor=pointer]:
+                  - /url: /srbzensar/AI_Playwright_DAP_B6_20261028/tags
+            - generic [ref=e188]:
+              - combobox "Go to file" [ref=e196]
+              - button "Code" [ref=e197] [cursor=pointer]
+          - generic [ref=e201]:
+            - generic [ref=e203]:
+              - heading "Latest commit" [level=2] [ref=e204]
+              - generic [ref=e207]:
+                - heading "History" [level=2] [ref=e208]
+                - link "2 Commits" [ref=e209] [cursor=pointer]:
+                  - /url: /srbzensar/AI_Playwright_DAP_B6_20261028/commits/main/
+            - heading "Folders and files" [level=2] [ref=e212]
+            - table "Folders and files" [ref=e214]:
+              - rowgroup:
+                - row "Name Last commit message Last commit date":
+                  - columnheader "Name"
+                  - columnheader "Last commit message"
+                  - columnheader "Last commit date"
+              - rowgroup [ref=e215]:
+                - row [ref=e216]:
+                  - cell [ref=e217]:
+                    - link ".github/workflows, (Directory)" [ref=e224] [cursor=pointer]:
+                      - /url: /srbzensar/AI_Playwright_DAP_B6_20261028/tree/main/.github/workflows
+                      - text: .github/workflows
+                  - cell [ref=e225]
+                  - cell [ref=e227]
+                - row [ref=e230]:
+                  - cell [ref=e231]:
+                    - link "config, (Directory)" [ref=e238] [cursor=pointer]:
+                      - /url: /srbzensar/AI_Playwright_DAP_B6_20261028/tree/main/config
+                      - text: config
+                  - cell [ref=e239]
+                  - cell [ref=e241]
+                - row [ref=e244]:
+                  - cell [ref=e245]:
+                    - link "enums, (Directory)" [ref=e252] [cursor=pointer]:
+                      - /url: /srbzensar/AI_Playwright_DAP_B6_20261028/tree/main/enums
+                      - text: enums
+                  - cell [ref=e253]
+                  - cell [ref=e255]
+                - row [ref=e258]:
+                  - cell [ref=e259]:
+                    - link "interfaces, (Directory)" [ref=e266] [cursor=pointer]:
+                      - /url: /srbzensar/AI_Playwright_DAP_B6_20261028/tree/main/interfaces
+                      - text: interfaces
+                  - cell [ref=e267]
+                  - cell [ref=e269]
+                - row [ref=e272]:
+                  - cell [ref=e273]:
+                    - link "src, (Directory)" [ref=e280] [cursor=pointer]:
+                      - /url: /srbzensar/AI_Playwright_DAP_B6_20261028/tree/main/src
+                      - text: src
+                  - cell [ref=e281]
+                  - cell [ref=e283]
+                - row [ref=e286]:
+                  - cell [ref=e287]:
+                    - link "testdata, (Directory)" [ref=e294] [cursor=pointer]:
+                      - /url: /srbzensar/AI_Playwright_DAP_B6_20261028/tree/main/testdata
+                      - text: testdata
+                  - cell [ref=e295]
+                  - cell [ref=e297]
+                - row [ref=e300]:
+                  - cell [ref=e301]:
+                    - link "tests, (Directory)" [ref=e308] [cursor=pointer]:
+                      - /url: /srbzensar/AI_Playwright_DAP_B6_20261028/tree/main/tests
+                      - text: tests
+                  - cell [ref=e309]
+                  - cell [ref=e311]
+                - row [ref=e314]:
+                  - cell [ref=e315]:
+                    - link "utils, (Directory)" [ref=e322] [cursor=pointer]:
+                      - /url: /srbzensar/AI_Playwright_DAP_B6_20261028/tree/main/utils
+                      - text: utils
+                  - cell [ref=e323]
+                  - cell [ref=e325]
+                - row [ref=e328]:
+                  - cell [ref=e329]:
+                    - link ".env.example, (File)" [ref=e336] [cursor=pointer]:
+                      - /url: /srbzensar/AI_Playwright_DAP_B6_20261028/blob/main/.env.example
+                      - text: .env.example
+                  - cell [ref=e337]
+                  - cell [ref=e339]
+                - row [ref=e342]:
+                  - cell [ref=e343]:
+                    - link ".gitignore, (File)" [ref=e350] [cursor=pointer]:
+                      - /url: /srbzensar/AI_Playwright_DAP_B6_20261028/blob/main/.gitignore
+                      - text: .gitignore
+                  - cell [ref=e351]
+                  - cell [ref=e353]
+                - row [ref=e356]:
+                  - cell [ref=e357]:
+                    - link "TC002_ValidLogin_AfterLogin.png, (File)" [ref=e364] [cursor=pointer]:
+                      - /url: /srbzensar/AI_Playwright_DAP_B6_20261028/blob/main/TC002_ValidLogin_AfterLogin.png
+                      - text: TC002_ValidLogin_AfterLogin.png
+                  - cell [ref=e365]
+                  - cell [ref=e367]
+                - row [ref=e370]:
+                  - cell [ref=e371]:
+                    - link "TC002_ValidLogin_BeforeLogin.png, (File)" [ref=e378] [cursor=pointer]:
+                      - /url: /srbzensar/AI_Playwright_DAP_B6_20261028/blob/main/TC002_ValidLogin_BeforeLogin.png
+                      - text: TC002_ValidLogin_BeforeLogin.png
+                  - cell [ref=e379]
+                  - cell [ref=e381]
+                - row [ref=e384]:
+                  - cell [ref=e385]:
+                    - link "package-lock.json, (File)" [ref=e392] [cursor=pointer]:
+                      - /url: /srbzensar/AI_Playwright_DAP_B6_20261028/blob/main/package-lock.json
+                      - text: package-lock.json
+                  - cell [ref=e393]
+                  - cell [ref=e395]
+                - row [ref=e398]:
+                  - cell [ref=e399]:
+                    - link "package.json, (File)" [ref=e406] [cursor=pointer]:
+                      - /url: /srbzensar/AI_Playwright_DAP_B6_20261028/blob/main/package.json
+                      - text: package.json
+                  - cell [ref=e407]
+                  - cell [ref=e409]
+                - row [ref=e412]:
+                  - cell [ref=e413]:
+                    - link "playwright.config.ts, (File)" [ref=e420] [cursor=pointer]:
+                      - /url: /srbzensar/AI_Playwright_DAP_B6_20261028/blob/main/playwright.config.ts
+                      - text: playwright.config.ts
+                  - cell [ref=e421]
+                  - cell [ref=e423]
+        - generic [ref=e428]:
+          - generic [ref=e429]:
+            - heading "About" [level=2] [ref=e430]
+            - generic [ref=e431]: No description, website, or topics provided.
+            - generic [ref=e432]:
+              - link "Activity" [ref=e435] [cursor=pointer]:
+                - /url: /srbzensar/AI_Playwright_DAP_B6_20261028/activity
+              - generic [ref=e438]:
+                - heading "Stars" [level=3] [ref=e439]
+                - generic [ref=e441]:
+                  - strong [ref=e444]: "0"
+                  - text: stars
+                - heading "Watchers" [level=3] [ref=e445]
+                - generic [ref=e447]:
+                  - strong [ref=e450]: "0"
+                  - text: watching
+                - heading "Forks" [level=3] [ref=e451]
+                - link [ref=e453] [cursor=pointer]:
+                  - /url: /srbzensar/AI_Playwright_DAP_B6_20261028/forks
+                  - strong [ref=e457]: "0"
+                  - text: forks
+            - link "Report repository" [ref=e459] [cursor=pointer]:
+              - /url: /contact/report-content?content_url=https%3A%2F%2Fgithub.com%2Fsrbzensar%2FAI_Playwright_DAP_B6_20261028&report=srbzensar+%28user%29
+          - heading "Releases" [level=2] [ref=e461]
+          - heading "Packages" [level=2] [ref=e465]
+          - heading "Contributors" [level=2] [ref=e468]
+          - heading "Languages" [level=2] [ref=e471]
+  - contentinfo [ref=e474]:
+    - heading "Footer" [level=2] [ref=e475]
+    - generic [ref=e476]:
+      - generic [ref=e477]:
+        - link "GitHub Homepage" [ref=e478] [cursor=pointer]:
+          - /url: https://github.com
+        - generic [ref=e481]: © 2026 GitHub, Inc.
+      - navigation "Footer" [ref=e482]:
+        - heading "Footer navigation" [level=3] [ref=e483]
+        - list "Footer navigation" [ref=e484]:
+          - listitem [ref=e485]:
+            - link "Terms" [ref=e486] [cursor=pointer]:
+              - /url: https://docs.github.com/site-policy/github-terms/github-terms-of-service
+          - listitem [ref=e487]:
+            - link "Privacy" [ref=e488] [cursor=pointer]:
+              - /url: https://docs.github.com/site-policy/privacy-policies/github-privacy-statement
+          - listitem [ref=e489]:
+            - link "Security" [ref=e490] [cursor=pointer]:
+              - /url: https://github.com/security
+          - listitem [ref=e491]:
+            - link "Status" [ref=e492] [cursor=pointer]:
+              - /url: https://www.githubstatus.com/
+          - listitem [ref=e493]:
+            - link "Community" [ref=e494] [cursor=pointer]:
+              - /url: https://github.community/
+          - listitem [ref=e495]:
+            - link "Docs" [ref=e496] [cursor=pointer]:
+              - /url: https://docs.github.com/
+          - listitem [ref=e497]:
+            - link "Contact" [ref=e498] [cursor=pointer]:
+              - /url: https://support.github.com?tags=dotcom-footer
+          - listitem [ref=e499]:
+            - button "Manage cookies" [ref=e501] [cursor=pointer]
+          - listitem [ref=e502]:
+            - button "Do not share my personal information" [ref=e504] [cursor=pointer]

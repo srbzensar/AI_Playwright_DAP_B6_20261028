@@ -1,7 +1,8 @@
 import { APIRequestContext } from '@playwright/test';
-import { config } from '../../config/env';
-import { WeatherUnit } from '../../enums/weatherUnit';
+import { config } from '../config/env';
+import { WeatherUnit } from '../enums/weatherUnit';
 
+// enum usage for the units of measurement - WeatherUnit enum is defined in src/enums/weatherUnit.ts
 export class WeatherService {
 
     private request: APIRequestContext;

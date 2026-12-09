@@ -1,5 +1,5 @@
 import { test } from '@playwright/test';
-import { config } from '../../config/env';
+import { config } from '../../src/config/env';
 import { LoginPage } from '../../src/pages_01/LoginPageEnhancedV2';
 import { DashboardPage } from '../../src/pages_01/DashboardPage';
 

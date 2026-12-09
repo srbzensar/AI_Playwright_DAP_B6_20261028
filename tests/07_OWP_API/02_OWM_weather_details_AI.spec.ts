@@ -1,5 +1,5 @@
 import { test, expect } from '@playwright/test';
-import { config } from '../../config/env';
+import { config } from '../../src/config/env';
 
 test('Verify OpenWeatherMap Weather Details for Pune', async ({ request }) => {
 

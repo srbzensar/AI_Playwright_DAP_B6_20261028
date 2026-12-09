@@ -1,6 +1,6 @@
 import { test } from '@playwright/test';
-import { config } from '../../config/env';
-import { login, login_enhanced } from '../../utils/loginHelper';
+import { config } from '../../src/config/env';
+import { login, login_enhanced } from '../../src/utils/loginHelper';
 
 test('OrangeHRM Valid Login', async ({ page }) => {
 

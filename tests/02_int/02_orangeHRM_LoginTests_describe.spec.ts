@@ -1,6 +1,6 @@
 import { test } from '@playwright/test';
-import { config } from '../../config/env';
-import { login_generic } from '../../utils/loginHelper';
+import { config } from '../../src/config/env';
+import { login_generic } from '../../src/utils/loginHelper';
 
 test.describe('@login OrangeHRM Login Tests', () => 
 {
